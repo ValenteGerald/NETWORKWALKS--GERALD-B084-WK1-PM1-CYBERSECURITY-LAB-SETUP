@@ -56,6 +56,4 @@ The lab is configured on a private virtual network so that additional machines c
 
 ## 👨‍💻 Author
 
-**Nathan John I. Martinez**
-
-BSCS-3A
+**Gerald L. Valente**
